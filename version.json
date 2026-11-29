@@ -1,9 +1,9 @@
 {
-  "version": "0.21.13",
-  "releaseDate": "2026-11-28",
+  "version": "0.22.0",
+  "releaseDate": "2026-11-29",
   "downloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.exe",
   "msiUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.msi",
-  "changelog": "v0.21.13: Refine Assistive Ball with Close Video label and smooth 3D growth animation, add Anime Like carousel tab and Show More popup modal to Anime DNA Studio, and upgrade DNA Studio dropdown to 60fps CSS grid expansion",
+  "changelog": "v0.22.0: Add Experimental AI-Powered 3D Stereoscopic Cinema Engine, Universal Calibration Wizard with Shareable Profiles, Instant 3D Anime Cards, 3D Subtitles, Full App & Big Picture 3D Mode, and Automated UI/3D Audit Tool",
   "mobileVersion": "0.16.7",
   "mobileDownloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-mobile.apk",
   "mobileReleaseDate": "2026-10-24",

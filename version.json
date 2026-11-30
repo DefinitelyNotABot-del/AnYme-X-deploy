@@ -1,9 +1,9 @@
 {
-  "version": "0.22.1",
-  "releaseDate": "2026-11-29",
+  "version": "0.22.2",
+  "releaseDate": "2026-11-30",
   "downloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.exe",
   "msiUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.msi",
-  "changelog": "v0.22.1: Fix Video 3D WebGL2 fallback, Calibration Wizard tab switching, Full App 3D buttons/icons, and CORS-free 3D anime card depth",
+  "changelog": "v0.22.2: Replace 3D Calibration Wizard placeholder drawing with high-detail AI anime artwork rendered live through the 3D stereoscopic filter",
   "mobileVersion": "0.16.7",
   "mobileDownloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-mobile.apk",
   "mobileReleaseDate": "2026-10-24",

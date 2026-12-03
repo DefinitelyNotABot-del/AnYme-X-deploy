@@ -1,9 +1,9 @@
 {
-  "version": "0.22.4",
-  "releaseDate": "2026-12-02",
+  "version": "0.22.5",
+  "releaseDate": "2026-12-03",
   "downloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.exe",
   "msiUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.msi",
-  "changelog": "v0.22.4: Fix cross-page anime poster healing via malId cache sharing, skip known-bad AniList URLs in fallback healer, and restore visible loading shimmer",
+  "changelog": "v0.22.5: Add GPU 30/60/120 FPS motion interpolation (MEMC) engine with anime cadence de-judder, scene-cut guard, and live FPS telemetry in Stream Stats",
   "mobileVersion": "0.16.7",
   "mobileDownloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-mobile.apk",
   "mobileReleaseDate": "2026-10-24",

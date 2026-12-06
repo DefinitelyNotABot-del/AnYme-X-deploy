@@ -1,9 +1,9 @@
 {
-  "version": "0.22.6",
-  "releaseDate": "2026-12-03",
+  "version": "0.22.7",
+  "releaseDate": "2026-12-06",
   "downloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.exe",
   "msiUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.msi",
-  "changelog": "v0.22.6: Upgrade GPU FrameGen engine with 3-level coarse-to-fine bidirectional optical flow, midpoint motion splatting for long-distance low-FPS anime jumps, and grain-immune cadence tracking",
+  "changelog": "v0.22.7: Add native Windows XInput (Steam Input) and Bluetooth PS5 DualSense controller bridge with non-standard HID & POV hat normalization",
   "mobileVersion": "0.16.7",
   "mobileDownloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-mobile.apk",
   "mobileReleaseDate": "2026-10-24",

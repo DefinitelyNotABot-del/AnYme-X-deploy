@@ -1,9 +1,9 @@
 {
-  "version": "0.22.10",
+  "version": "0.22.11",
   "releaseDate": "2026-12-06",
   "downloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.exe",
   "msiUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.msi",
-  "changelog": "v0.22.10: Fix v0.22.7+ winmm heap-corruption crashes, add app-wide error & crash logger, overhaul Big Picture/Watch Page controller selector & gap navigation, silence Alt-Tab reconnect spam, and add universal AI backend compatibility (OpenVINO NPU/DirectML/CUDA/MLX/GGUF)",
+  "changelog": "v0.22.11: Fix WakeLock TypeError and eliminate winmm/setupapi 0xc0000374 heap corruption crash via dedicated XInput-only poller thread",
   "mobileVersion": "0.16.7",
   "mobileDownloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-mobile.apk",
   "mobileReleaseDate": "2026-10-24",

@@ -1,9 +1,9 @@
 {
-  "version": "0.22.7",
+  "version": "0.22.8",
   "releaseDate": "2026-12-06",
   "downloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.exe",
   "msiUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.msi",
-  "changelog": "v0.22.7: Add native Windows XInput (Steam Input) and Bluetooth PS5 DualSense controller bridge with non-standard HID & POV hat normalization",
+  "changelog": "v0.22.8: Fix Spacebar watch controls, add AnYme to Steam library, integrate 3D AI selector into player controls, add 3D download retention + max-accuracy depth metadata, and add optional 3D AI installer prompt with minimum requirements",
   "mobileVersion": "0.16.7",
   "mobileDownloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-mobile.apk",
   "mobileReleaseDate": "2026-10-24",

@@ -1,9 +1,9 @@
 {
-  "version": "0.22.14",
-  "releaseDate": "2026-12-06",
+  "version": "0.22.15",
+  "releaseDate": "2026-12-07",
   "downloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.exe",
   "msiUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.msi",
-  "changelog": "v0.22.14: Prefetch demuxed audio segments alongside video cache, recover missing audio SourceBuffer cleanly, and compact PlayerControls into a single horizontal line",
+  "changelog": "v0.22.15: Remove seek/rewind toast notification boxes in video player",
   "mobileVersion": "0.16.7",
   "mobileDownloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-mobile.apk",
   "mobileReleaseDate": "2026-10-24",

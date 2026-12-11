@@ -1,9 +1,9 @@
 {
-  "version": "0.22.18",
-  "releaseDate": "2026-12-08",
+  "version": "0.22.19",
+  "releaseDate": "2026-12-11",
   "downloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.exe",
   "msiUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.msi",
-  "changelog": "v0.22.18: Hover-only player tooltips that auto-hide after 5s; keyboard seeking no longer parks focus selector on control buttons",
+  "changelog": "v0.22.19: Integrate self-contained native anyme3d_engine crate for automatic streaming RAM lookahead and offline .d3d depth sidecars",
   "mobileVersion": "0.16.7",
   "mobileDownloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-mobile.apk",
   "mobileReleaseDate": "2026-10-24",

@@ -1,13 +1,13 @@
 {
-  "version": "0.22.21",
-  "releaseDate": "2026-12-13",
+  "version": "0.22.22",
+  "releaseDate": "2026-12-14",
   "downloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.exe",
   "msiUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.msi",
-  "changelog": "v0.22.21: Public release hardening: anti-RE shield, encrypted bounded hardware-stamped logs, AES-256-GCM userdata encryption, 1-click Chrome MAL OAuth, side-rail + 5s-skip pre-roll ads, crypto donations, and Ed25519+SHA256 signed updater",
+  "changelog": "v0.22.22: Eliminate C/C++ BoringSSL and PDB build path leaks from release PE64 binary via isolated Public target dir and /PDBALTPATH",
   "mobileVersion": "0.16.7",
   "mobileDownloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-mobile.apk",
   "mobileReleaseDate": "2026-10-24",
   "mobileChangelog": "v0.16.7: Decoupled mobile updates, full NSFW MAL sync matching web stats, Flixera token security fix, ReCloud NovusCloud redirects, clean default video player integration",
-  "sha256": "4e9c09e06c26b97c385b4a06f753b01fc261f87b402bc8dfb7faa020fda9c32c",
-  "signature": "0649453a0dc828507644c52dd8e696fc0a3602803f01e1a040d66123c0e39dbd47ee786d1c4d959b059c3a47753586c5bb009d0ffb9c098460f7238631218d0c"
+  "sha256": "42e3a4663595b14f7a239472b49b765bf360293e973b0c9855df1dd0e6b2609b",
+  "signature": "909bc2717211682dddf1cc266bca63f4aa5963365905b264828038b3f3b72dc905e8f0a683b0333a36b0883cffcf8cac05ce9cbda547fa5a9f21604300e9a10b"
 }

@@ -1,13 +1,13 @@
 {
-  "version": "0.22.23",
+  "version": "0.22.24",
   "releaseDate": "2026-12-14",
   "downloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.exe",
   "msiUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.msi",
-  "changelog": "v0.22.23: Fix missing Activity icon import in Settings and verify zero-leak production UI",
+  "changelog": "v0.22.24: Fix infinite startup reload loop on home production build",
   "mobileVersion": "0.16.7",
   "mobileDownloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-mobile.apk",
   "mobileReleaseDate": "2026-10-24",
   "mobileChangelog": "v0.16.7: Decoupled mobile updates, full NSFW MAL sync matching web stats, Flixera token security fix, ReCloud NovusCloud redirects, clean default video player integration",
-  "sha256": "a42f6ee7dc43dd72344451ec4cbd2fc54362bb1619a5f7d6bcfb2a43471b4d82",
-  "signature": "5f45187925134bf38a842d4fc432cca772ec4971cef005b301dc023ad528391eb71a438ae92d1fd42ac07f33ac8be3b138737878109cf9ea936351904788b30e"
+  "sha256": "0c45d5f51ed4f33ee8effa39fcdeccad6908c8d8ea3d0a82501bf99de332eac5",
+  "signature": "4361d76c4e7724be2c9f56780b3bd66d9734ef5e0c98007a134be7732f9ef7aa914cbcb70c1a64a181cea7d85d22ba728a1b7cf36ab05b9e15ad3dfca39b6209"
 }

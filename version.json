@@ -1,13 +1,13 @@
 {
-  "version": "0.22.24",
+  "version": "0.22.25",
   "releaseDate": "2026-12-14",
   "downloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.exe",
   "msiUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.msi",
-  "changelog": "v0.22.24: Fix infinite startup reload loop on home production build",
+  "changelog": "v0.22.25: Full-height edge-to-edge side ad banners with inward layout gutters and login route redirect",
   "mobileVersion": "0.16.7",
   "mobileDownloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-mobile.apk",
   "mobileReleaseDate": "2026-10-24",
   "mobileChangelog": "v0.16.7: Decoupled mobile updates, full NSFW MAL sync matching web stats, Flixera token security fix, ReCloud NovusCloud redirects, clean default video player integration",
-  "sha256": "0c45d5f51ed4f33ee8effa39fcdeccad6908c8d8ea3d0a82501bf99de332eac5",
-  "signature": "4361d76c4e7724be2c9f56780b3bd66d9734ef5e0c98007a134be7732f9ef7aa914cbcb70c1a64a181cea7d85d22ba728a1b7cf36ab05b9e15ad3dfca39b6209"
+  "sha256": "e68e0365d37bf23d80311db87a95ebeb46e36424842c5ec9204774ad1c96f586",
+  "signature": "c90844cda5db1c8c25ac0358c3f9eb35ab87f0c3e46b50e29f0e6333b26e5e6f337de8410c85b51ba0f8a721558d55e01af48c39d16f8a70661f6889958b8405"
 }

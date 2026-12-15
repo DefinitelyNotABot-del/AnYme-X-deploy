@@ -1,9 +1,9 @@
 {
-  "version": "0.22.20",
-  "releaseDate": "2026-12-12",
+  "version": "0.22.21",
+  "releaseDate": "2026-12-15",
   "downloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.exe",
   "msiUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.msi",
-  "changelog": "v0.22.20: Remove AnYme3D engine from app runtime, lock all 3D UI controls disabled, and document all 3D UI elements for future reconnection",
+  "changelog": "v0.22.21: Fix RAM/SSD cache ABR level mismatch buffering, hide native controls during embedded fallback, and isolate personal AnYme from public KuroStream",
   "mobileVersion": "0.16.7",
   "mobileDownloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-mobile.apk",
   "mobileReleaseDate": "2026-10-24",

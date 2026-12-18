@@ -1,9 +1,9 @@
 {
-  "version": "0.22.21",
-  "releaseDate": "2026-12-15",
+  "version": "0.22.22",
+  "releaseDate": "2026-12-18",
   "downloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.exe",
   "msiUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.msi",
-  "changelog": "v0.22.21: Fix RAM/SSD cache ABR level mismatch buffering, hide native controls during embedded fallback, and isolate personal AnYme from public KuroStream",
+  "changelog": "v0.22.22: Fix finished movie showing 13 episodes and matching TV series instead of movie",
   "mobileVersion": "0.16.7",
   "mobileDownloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-mobile.apk",
   "mobileReleaseDate": "2026-10-24",

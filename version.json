@@ -1,9 +1,9 @@
 {
-  "version": "0.22.23",
+  "version": "0.22.24",
   "releaseDate": "2026-12-27",
   "downloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.exe",
   "msiUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.msi",
-  "changelog": "v0.22.23: Load multi-server Ad Map across providers/HLS and fix downloader, CSP, and subtitle errors",
+  "changelog": "v0.22.24: Fix updater IPv4 mirror fallback, 12s connect timeout, PE validation, and lock-safe silent install",
   "mobileVersion": "0.16.7",
   "mobileDownloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-mobile.apk",
   "mobileReleaseDate": "2026-10-24",

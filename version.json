@@ -1,9 +1,9 @@
 {
-  "version": "0.22.27",
+  "version": "0.22.28",
   "releaseDate": "2026-12-29",
   "downloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.exe",
   "msiUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-X-Setup.msi",
-  "changelog": "v0.22.27: Fix updater mid-stream body decoding with HTTP/1.1 mirror retries, speed up cover loading, and make build/deploy scripts token-efficient",
+  "changelog": "v0.22.28: Fix Miruro HLS level playlist wreq timeout with 18000ms timeout and retry",
   "mobileVersion": "0.16.7",
   "mobileDownloadUrl": "https://github.com/DefinitelyNotABot-del/AnYme-X-deploy/raw/main/AnYme-mobile.apk",
   "mobileReleaseDate": "2026-10-24",
